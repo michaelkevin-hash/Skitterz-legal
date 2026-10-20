@@ -1,0 +1,21 @@
+# Skitterz — Legal
+
+Public static pages for Skitterz.
+
+## Privacy policy
+
+- `index.html` — bilingual (Bahasa Indonesia + English) privacy policy.
+- Live URL: <https://michaelkevin-hash.github.io/skitterz-legal/>
+
+## Hosting
+
+This repository is served with GitHub Pages from the `main` branch, repository root.
+No build step, cookies, analytics, or third-party scripts are used.
+
+## Update policy
+
+When Skitterz adds ads, analytics, crash reporting, IAP, or any network feature:
+
+1. Update `index.html` (both languages) before shipping the build.
+2. Update the Play Console Data safety form to match.
+3. Bump the "Last updated" date.
