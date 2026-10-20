@@ -5,7 +5,7 @@ Public static pages for Skitterz.
 ## Privacy policy
 
 - `index.html` — bilingual (Bahasa Indonesia + English) privacy policy.
-- Live URL: <https://michaelkevin-hash.github.io/skitterz-legal/>
+- Live URL: <https://michaelkevin-hash.github.io/Skitterz-legal/>
 
 ## Hosting
 
