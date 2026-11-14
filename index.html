@@ -6,7 +6,7 @@
   <meta name="color-scheme" content="light">
   <meta name="theme-color" content="#FFE3B3">
   <title>Skitterz — Kebijakan Privasi / Privacy Policy</title>
-  <meta name="description" content="Kebijakan privasi Skitterz (ID/EN). Privacy policy for Skitterz.">
+  <meta name="description" content="Kebijakan privasi Skitterz (ID/EN), termasuk peringkat global opsional Google Play Games. Privacy policy for Skitterz.">
   <style>
     :root {
       --sky-top: #FFE3B3;
@@ -129,7 +129,7 @@
     <div class="wrap">
       <span class="brand">Skitterz</span>
       <h1>Kebijakan Privasi<br>Privacy Policy</h1>
-      <p class="subtitle">ID · Bahasa Indonesia — dan EN · English. Berlaku untuk aplikasi Android Skitterz (<code>com.skitterz.game</code>).</p>
+      <p class="subtitle">ID · Bahasa Indonesia — dan EN · English. Berlaku untuk aplikasi Android Skitterz (<code>com.skitterz.game</code>). Peringkat global memakai Google Play Games.</p>
       <nav class="lang-nav" aria-label="Pilih bahasa / Choose language">
         <a href="#id">Bahasa Indonesia</a>
         <a href="#en">English</a>
@@ -140,15 +140,15 @@
   <main class="wrap">
     <section class="card" id="id" lang="id">
       <h2>Kebijakan Privasi — Bahasa Indonesia</h2>
-      <p class="meta">Tanggal efektif: 20 Oktober 2026 · Terakhir diperbarui: 20 Oktober 2026</p>
+      <p class="meta">Tanggal efektif: 14 November 2026 · Terakhir diperbarui: 14 November 2026</p>
 
-      <p>Skitterz adalah game endless hopper untuk Android yang diterbitkan di Google Play. Kami menghormati privasi pemain dan merancang game ini agar dapat dimainkan tanpa akun, tanpa iklan, dan tanpa pengiriman data ke server kami.</p>
+      <p>Skitterz adalah game endless hopper untuk Android. Game dapat dimainkan tanpa akun, dan progres utama disimpan di perangkat. Peringkat global bersifat opsional dan memakai Google Play Games Services (PGS).</p>
 
       <div class="callout">
-        <strong>Ringkasnya:</strong> versi Skitterz yang diuji saat ini menyimpan progres hanya di perangkatmu. Kami tidak mengumpulkan, menjual, atau membagikan data pribadi. Build rilis Android tidak meminta izin <code>INTERNET</code>.
+        <strong>Ringkasnya:</strong> tanpa opt-in Peringkat, Skitterz tidak mengirim progres ke server Skitterz. Jika kamu mengaktifkan Peringkat, nama tampilan Play Games, skor, dan metadata run akan tampil publik di papan peringkat dan diproses oleh Google.
       </div>
 
-      <h3>1. Data yang disimpan</h3>
+      <h3>1. Data yang disimpan lokal</h3>
       <p>Skitterz menyimpan data berikut secara lokal di perangkat melalui penyimpanan aplikasi Android:</p>
       <ul>
         <li>skor terbaik dan jumlah run;</li>
@@ -156,55 +156,65 @@
         <li>pengaturan suara, musik, haptik, tombol arah, dan preferensi tutorial;</li>
         <li>sesi permainan tersimpan (posisi, rantai, skor) agar permainan bisa dilanjutkan.</li>
       </ul>
-      <p>Data tersebut tidak dikirim ke server Skitterz. Kami tidak meminta nama, email, nomor telepon, lokasi, kontak, kamera, mikrofon, atau ID iklan.</p>
+      <p>Data tersebut tidak dikirim ke server Skitterz. Kami tidak meminta email, nomor telepon, lokasi, kontak, kamera, mikrofon, atau ID iklan.</p>
 
-      <h3>2. Iklan, analytics, dan crash reporting</h3>
-      <p>Versi yang diuji saat ini <strong>tidak menampilkan iklan</strong>, <strong>tidak memakai analytics</strong>, dan <strong>tidak memakai layanan crash reporting pihak ketiga</strong>. Tidak ada SDK iklan atau pelacakan di build ini. Jika fitur tersebut ditambahkan di versi mendatang, kebijakan ini akan diperbarui sebelum versi tersebut dirilis, dan Play Console Data safety akan disesuaikan.</p>
+      <h3>2. Peringkat global (opsional, Google Play Games)</h3>
+      <p>Jika kamu menekan <strong>Aktifkan peringkat</strong>, Skitterz meminta izin Play Games dan mengirim skor run yang selesai. Data yang terlihat di papan peringkat:</p>
+      <ul>
+        <li>nama tampilan dan avatar Play Games;</li>
+        <li>skor dan peringkat;</li>
+        <li>metadata run (baris, panjang rantai, nuts, durasi) sebagai <code>scoreTag</code>.</li>
+      </ul>
+      <p>Data ini dibagikan kepada pemain lain yang membuka papan peringkat. Google Play Games juga memproses data analytics dan diagnostics untuk layanan PGS. SDK Play Games dapat melakukan autentikasi platform dan mengirim diagnostics/analytics layanan Google saat app dibuka; Skitterz tidak memuat atau mengirim skor leaderboard sampai kamu mengaktifkan Peringkat.</p>
+      <p>Kamu dapat mematikan <strong>Peringkat global</strong> di Pengaturan kapan saja. App berhenti mengirim skor baru. Skor yang sudah terkirim dikelola oleh Play Games; kelola atau hapus profil/data Play Games lewat <a href="https://play.google.com/games/profile">play.google.com/games/profile</a> atau Google My Account. Untuk permintaan penyembunyian skor dari papan, hubungi kami.</p>
 
-      <h3>3. Izin Android dan koneksi internet</h3>
-      <p>Build rilis Android Skitterz tidak meminta izin <code>INTERNET</code>. Build pengembangan internal dapat meminta izin tersebut untuk kebutuhan tooling Flutter, tetapi build tersebut tidak dibagikan ke pemain. Game tidak menghubungi server untuk bermain.</p>
+      <h3>3. Iklan, analytics, dan crash reporting</h3>
+      <p>Skitterz tidak memasang SDK iklan, analytics, atau crash reporting sendiri. SDK Play Games membawa analytics/diagnostics Google untuk stabilitas layanan.</p>
 
-      <h3>4. Backup perangkat</h3>
+      <h3>4. Izin Android dan koneksi internet</h3>
+      <p>Build Skitterz meminta izin <code>INTERNET</code> hanya untuk Peringkat Play Games. Tanpa opt-in, app tidak memuat atau mengirim skor leaderboard. Tidak ada izin lokasi, kontak, kamera, mikrofon, atau advertising ID.</p>
+
+      <h3>5. Backup perangkat</h3>
       <p>Jika backup Android diaktifkan di perangkatmu, sistem operasi dapat menyalin data aplikasi (termasuk progres) sesuai pengaturan Google/Android. Backup tersebut dikendalikan oleh sistem dan pengaturan akunmu, bukan oleh server Skitterz.</p>
 
-      <h3>5. Menghapus data</h3>
-      <p>Karena data disimpan lokal, kamu dapat menghapusnya sendiri:</p>
+      <h3>6. Menghapus data</h3>
+      <p>Untuk data lokal, kamu dapat menghapusnya sendiri:</p>
       <ul>
         <li><strong>Reset progres</strong> di Pengaturan game (menghapus skor, unlock critter, dan nuts);</li>
         <li><strong>Pengaturan Android → Aplikasi → Skitterz → Penyimpanan → Hapus data</strong>;</li>
         <li>atau uninstall aplikasi.</li>
       </ul>
-      <p>Tidak ada data akun di server yang perlu dihapus. Untuk pertanyaan privasi, hubungi kami di <a href="mailto:michaelkevin3112@gmail.com">michaelkevin3112@gmail.com</a>.</p>
+      <p>Untuk data Peringkat, kelola profil Play Games atau hubungi <a href="mailto:michaelkevin3112@gmail.com">michaelkevin3112@gmail.com</a>.</p>
 
-      <h3>6. Anak-anak</h3>
-      <p>Skitterz ditujukan untuk pemain berusia 13 tahun ke atas dan tidak dirancang untuk anak di bawah 13 tahun atau untuk program Designed for Families. Kami tidak dengan sengaja mengumpulkan data dari anak di bawah 13 tahun.</p>
+      <h3>7. Anak-anak</h3>
+      <p>Skitterz ditujukan untuk pemain berusia 13 tahun ke atas dan tidak dirancang untuk anak di bawah 13 tahun atau untuk program Designed for Families. Peringkat membutuhkan akun Google Play Games. Kami tidak dengan sengaja mengumpulkan data dari anak di bawah 13 tahun.</p>
 
-      <h3>7. Perubahan kebijakan</h3>
+      <h3>8. Perubahan kebijakan</h3>
       <p>Kami dapat memperbarui kebijakan ini jika fitur atau persyaratan Play berubah. Versi terbaru selalu tersedia di halaman ini dengan tanggal pembaruan. Perubahan material akan diumumkan melalui halaman ini dan, bila relevan, melalui catatan rilis aplikasi.</p>
 
-      <h3>8. Kontak</h3>
+      <h3>9. Kontak</h3>
       <p>Pertanyaan tentang privasi: <a href="mailto:michaelkevin3112@gmail.com">michaelkevin3112@gmail.com</a>.</p>
 
       <div class="grid">
-        <div class="mini"><strong>Tanpa akun</strong>Tidak ada login atau profil server.</div>
+        <div class="mini"><strong>Lokal</strong>Progres utama tersimpan di perangkatmu.</div>
+        <div class="mini"><strong>Peringkat opsional</strong>Hanya aktif jika kamu menyalakannya.</div>
         <div class="mini"><strong>Tanpa iklan</strong>Tidak ada SDK iklan di build ini.</div>
-        <div class="mini"><strong>Tanpa analytics</strong>Tidak ada event yang dikirim keluar.</div>
-        <div class="mini"><strong>Lokal</strong>Progres tersimpan di perangkatmu.</div>
+        <div class="mini"><strong>13+</strong>Bukan untuk anak di bawah 13 tahun.</div>
       </div>
       <p class="top"><a href="#en">Baca versi English ↓</a></p>
     </section>
 
     <section class="card" id="en" lang="en">
       <h2>Privacy Policy — English</h2>
-      <p class="meta">Effective date: October 20, 2026 · Last updated: October 20, 2026</p>
+      <p class="meta">Effective date: November 14, 2026 · Last updated: November 14, 2026</p>
 
-      <p>Skitterz is an endless hopper game for Android published on Google Play. We respect player privacy and designed the game to be playable without an account, without ads, and without sending data to our servers.</p>
+      <p>Skitterz is an endless hopper game for Android. The game is playable without an account, and core progress is stored on your device. The global leaderboard is optional and uses Google Play Games Services (PGS).</p>
 
       <div class="callout">
-        <strong>In short:</strong> the Skitterz build currently in testing stores progress on your device only. We do not collect, sell, or share personal data. The Android release build does not request the <code>INTERNET</code> permission.
+        <strong>In short:</strong> without opting into the leaderboard, Skitterz does not send progress to a Skitterz server. If you enable the leaderboard, your Play Games display name, score, and run metadata are visible on the public leaderboard and processed by Google.
       </div>
 
-      <h3>1. Data stored on your device</h3>
+      <h3>1. Data stored locally</h3>
       <p>Skitterz stores the following data locally through Android app storage:</p>
       <ul>
         <li>best score and number of runs;</li>
@@ -212,40 +222,50 @@
         <li>audio, music, haptics, D-pad, and tutorial preferences;</li>
         <li>a saved game session (position, chain, score) so you can resume.</li>
       </ul>
-      <p>This data is not sent to a Skitterz server. We do not ask for your name, email address, phone number, location, contacts, camera, microphone, or advertising ID.</p>
+      <p>This data is not sent to a Skitterz server. We do not ask for your email address, phone number, location, contacts, camera, microphone, or advertising ID.</p>
 
-      <h3>2. Ads, analytics, and crash reporting</h3>
-      <p>The build currently in testing <strong>does not show ads</strong>, <strong>does not use analytics</strong>, and <strong>does not use third-party crash reporting</strong>. There is no advertising or tracking SDK in this build. If these features are added in a future version, this policy will be updated before that version ships, and the Play Console Data safety form will be updated accordingly.</p>
-
-      <h3>3. Android permissions and internet access</h3>
-      <p>The Android release build of Skitterz does not request the <code>INTERNET</code> permission. Internal development builds may request it for Flutter tooling, but those builds are not distributed to players. The game does not contact a server to play.</p>
-
-      <h3>4. Device backup</h3>
-      <p>If Android backup is enabled on your device, the operating system may copy app data (including progress) according to your Google/Android settings. That backup is controlled by the system and your account settings, not by a Skitterz server.</p>
-
-      <h3>5. Deleting your data</h3>
-      <p>Because data is stored locally, you can delete it yourself:</p>
+      <h3>2. Global leaderboard (optional, Google Play Games)</h3>
+      <p>If you tap <strong>Enable leaderboard</strong>, Skitterz asks Play Games for permission and submits finished-run scores. The leaderboard shows:</p>
       <ul>
-        <li><strong>Reset progress</strong> in the game's Settings (clears score, critter unlocks, and nuts);</li>
+        <li>your Play Games display name and avatar;</li>
+        <li>your score and rank;</li>
+        <li>run metadata (row, chain length, nuts, duration) as a <code>scoreTag</code>.</li>
+      </ul>
+      <p>This data is shared with other players who open the leaderboard. Google Play Games also processes analytics and diagnostics for the PGS service. The Play Games SDK may perform platform authentication and send Google service diagnostics/analytics when the app starts; Skitterz does not load or submit leaderboard scores until you enable the leaderboard.</p>
+      <p>You can turn off <strong>Global leaderboard</strong> in Settings at any time. The app stops submitting new scores. Scores already submitted are managed by Play Games; manage or delete your Play Games profile/data at <a href="https://play.google.com/games/profile">play.google.com/games/profile</a> or Google My Account. Contact us to request hiding a score from the board.</p>
+
+      <h3>3. Ads, analytics, and crash reporting</h3>
+      <p>Skitterz does not ship its own ads, analytics, or crash reporting SDK. The Play Games SDK includes Google analytics/diagnostics for service stability.</p>
+
+      <h3>4. Android permissions and internet access</h3>
+      <p>The Skitterz build requests <code>INTERNET</code> only for the Play Games leaderboard. Without opt-in, the app does not load or submit leaderboard scores. No location, contacts, camera, microphone, or advertising ID permission is requested.</p>
+
+      <h3>5. Device backup</h3>
+      <p>If Android backup is enabled, the OS may copy app data according to your Google/Android settings. Backup is controlled by the system, not a Skitterz server.</p>
+
+      <h3>6. Deleting data</h3>
+      <p>For local data, you can delete it yourself:</p>
+      <ul>
+        <li><strong>Reset progress</strong> in Settings (score, critter unlocks, nuts);</li>
         <li><strong>Android Settings → Apps → Skitterz → Storage → Clear data</strong>;</li>
         <li>or uninstall the app.</li>
       </ul>
-      <p>There is no server-side account data to delete. For privacy questions, contact us at <a href="mailto:michaelkevin3112@gmail.com">michaelkevin3112@gmail.com</a>.</p>
+      <p>For leaderboard data, manage your Play Games profile or contact <a href="mailto:michaelkevin3112@gmail.com">michaelkevin3112@gmail.com</a>.</p>
 
-      <h3>6. Children</h3>
-      <p>Skitterz is intended for players aged 13 and over and is not designed for children under 13 or for the Designed for Families program. We do not knowingly collect data from children under 13.</p>
+      <h3>7. Children</h3>
+      <p>Skitterz is intended for players aged 13 and over and is not designed for children under 13 or the Designed for Families program. The leaderboard requires a Google Play Games account. We do not knowingly collect data from children under 13.</p>
 
-      <h3>7. Changes to this policy</h3>
+      <h3>8. Changes to this policy</h3>
       <p>We may update this policy if features or Play requirements change. The latest version is always available on this page with an updated date. Material changes will be announced on this page and, where relevant, in the app's release notes.</p>
 
-      <h3>8. Contact</h3>
+      <h3>9. Contact</h3>
       <p>Privacy questions: <a href="mailto:michaelkevin3112@gmail.com">michaelkevin3112@gmail.com</a>.</p>
 
       <div class="grid">
-        <div class="mini"><strong>No account</strong>No login or server profile.</div>
+        <div class="mini"><strong>Local</strong>Core progress stays on your device.</div>
+        <div class="mini"><strong>Optional leaderboard</strong>Only active if you enable it.</div>
         <div class="mini"><strong>No ads</strong>No advertising SDK in this build.</div>
-        <div class="mini"><strong>No analytics</strong>No events are sent out.</div>
-        <div class="mini"><strong>Local</strong>Progress stays on your device.</div>
+        <div class="mini"><strong>13+</strong>Not intended for children under 13.</div>
       </div>
       <p class="top"><a href="#id">Baca versi Bahasa Indonesia ↑</a></p>
     </section>

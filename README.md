@@ -19,3 +19,10 @@ When Skitterz adds ads, analytics, crash reporting, IAP, or any network feature:
 1. Update `index.html` (both languages) before shipping the build.
 2. Update the Play Console Data safety form to match.
 3. Bump the "Last updated" date.
+
+## History
+
+- **2026-11-14** — documented the optional Google Play Games Services
+  leaderboard: Play Games display name/avatar, score, rank, run metadata,
+  `INTERNET` permission, PGS analytics/diagnostics, and deletion via the Play
+  Games profile.
