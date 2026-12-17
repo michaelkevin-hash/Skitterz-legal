@@ -35,3 +35,6 @@ When Skitterz adds ads, analytics, crash reporting, IAP, or any network feature:
 - **2026-12-02** — added bilingual terms of service for the monetization
   release: virtual nuts with no cash value, Google Play Billing purchases and
   refunds, optional rewarded ads, and leaderboard fair-play rules.
+- **2026-12-17** — privacy policy updated for the monetization release:
+  optional rewarded ads (Google AdMob + UMP consent, advertising ID), nut
+  purchases via Google Play Billing, and the `INTERNET` permission reason.
